@@ -1,5 +1,5 @@
 parameters:
-    env(UPDATE_REPOSITORY): 'fayouz/rocket-clean'
+    env(UPDATE_REPOSITORY): 'loussatech/rocket-clean'
     env(ROCKET_PLACE_URL): ''
     env(ROCKET_STOCK_URL): ''
     env(CLEANING_RECURRENCE_DAYS): '14'

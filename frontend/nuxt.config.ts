@@ -33,8 +33,8 @@ export default defineNuxtConfig({
       pwa: true,
       apiBase: 'http://localhost:9000',
       // Dashboard shortcuts.
-      docsUrl: 'https://github.com/fayouz/rocket-clean/tree/develop/docs/content',
-      changelogUrl: 'https://github.com/fayouz/rocket-clean/blob/develop/CHANGELOG.md',
+      docsUrl: 'https://github.com/loussatech/rocket-clean/tree/develop/docs/content',
+      changelogUrl: 'https://github.com/loussatech/rocket-clean/blob/develop/CHANGELOG.md',
     },
   },
 })

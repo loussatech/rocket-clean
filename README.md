@@ -1,6 +1,6 @@
 # Rocket Clean
 
-**Ménage** des lieux (logements, locaux…) : ménages planifiés par lieu, checklist, photos avant/après/dégât (Rocket Cloud), relevés de stock (Rocket Stock / Place), **linge** (kits, états, lavages, blanchisserie, alertes avant arrivée), lien secret sans compte pour la personne qui fait le ménage, e-mails (Rocket Mailer), tableau de bord. Extrait de [rocket-place](https://github.com/fayouz/rocket-place) ; brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/fayouz/rocket-core).
+**Ménage** des lieux (logements, locaux…) : ménages planifiés par lieu, checklist, photos avant/après/dégât (Rocket Cloud), relevés de stock (Rocket Stock / Place), **linge** (kits, états, lavages, blanchisserie, alertes avant arrivée), lien secret sans compte pour la personne qui fait le ménage, e-mails (Rocket Mailer), tableau de bord. Extrait de [rocket-place](https://github.com/loussatech/rocket-place) ; brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/loussatech/rocket-core).
 
 | Dossier | Stack |
 |---|---|
@@ -105,8 +105,8 @@ Publiées par la CI (workflow réutilisable `docker-images.yml` de rocket-core) 
 
 | Image | Contenu |
 | --- | --- |
-| `ghcr.io/fayouz/rocket-clean-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
-| `ghcr.io/fayouz/rocket-clean-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-clean-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-clean-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
 
 - Tags : `vX.Y.Z`, `X.Y.Z`, `X.Y`, `latest` (dernier tag) et `sha-<commit>` ; multi-arch `linux/amd64` + `linux/arm64` ; labels OCI (source, version, révision), SBOM et provenance.
 - Sur les PR et branches : build `linux/amd64` de validation + tests de fumée, jamais poussé.
