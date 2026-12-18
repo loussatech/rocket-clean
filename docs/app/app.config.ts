@@ -7,6 +7,6 @@ export default defineAppConfig({
   },
   site: {
     title: 'Rocket Clean',
-    repository: 'https://github.com/fayouz/rocket-clean',
+    repository: 'https://github.com/loussatech/rocket-clean',
   },
 })

@@ -1,6 +1,6 @@
 # Rocket Clean
 
-**Ménage** des lieux, extrait de Rocket Place, sur la stack des briques Rocket. Socle commun : [rocket-core](https://github.com/fayouz/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici.
+**Ménage** des lieux, extrait de Rocket Place, sur la stack des briques Rocket. Socle commun : [rocket-core](https://github.com/loussatech/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici.
 
 ## Repères
 - `app_id` `clean`, jetons d'application `rcl_…`, ports front 4000 · api 9000 · docs 4001. Base de dev : conteneur `rocket-clean-db` (postgres:16-alpine, 127.0.0.1:55437, app/app), `.env.local` / `.env.test.local` non suivis.
